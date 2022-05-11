@@ -1,6 +1,6 @@
 Bem vindo a Wiki FEI_MDSMarket!
 
-Wiki da parte do Market da Atividade StockFEI (Projeto 2)
+Wiki da parte do Market da Atividade StockFEI (Projeto 2) para CC6522 - MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS
 
 Projeto elaborado por Eiji Kasai Dogen. RA: 22.219.027-4
 
