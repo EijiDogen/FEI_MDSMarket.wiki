@@ -11,7 +11,7 @@
 * [Diagramas de Sequencia][seque1]
 
 # Diagramas de Estado
-* [Diagrama de Estado][estado1]
+* [Diagramas de Estado][estado1]
 
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
