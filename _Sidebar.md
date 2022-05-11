@@ -16,9 +16,9 @@
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
 
-[home]: https://github.com/EijiDogen/BrainForHire/wiki
+[home]: https://github.com/EijiDogen/FEI_MDSMarket/wiki
 
-[casouso]: https://github.com/EijiDogen/BrainForHire/wiki
+[casouso]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Casos-de-Uso
 
 [classes]: https://github.com/EijiDogen/BrainForHire/wiki
 
