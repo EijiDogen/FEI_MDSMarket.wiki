@@ -30,5 +30,5 @@ Cliente deve estar autenticado e no menu inicial.
 ##
 ### Fluxo de exceção
 5a. Sistema é informado pelo Broker que a ordem já foi executada e não pode ser cancelada.<br>
-5a2. Sistema informa o cliente que o cancelamento não foi possível.
-5a3. Cliente confirma que recebeu a mensagem, encerrando o caso de uso.
+5a2. Sistema informa o cliente que o cancelamento não foi possível.<br>
+5a3. Cliente confirma que recebeu a mensagem, encerrando o caso de uso.<br>
