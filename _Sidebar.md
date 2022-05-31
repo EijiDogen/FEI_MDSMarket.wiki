@@ -1,8 +1,15 @@
 # MDSMarket
 * [Home][home]
 
-# Diagrama de Casos de uso
-* [Casos de uso][casouso]
+# Casos de uso
+* [Diagrama Casos de uso][casouso]
+* [Especificação UC01 Cadastrar][espec1]
+* [Especificação UC02 Criar OC/OV][espec2]
+* [Especificação UC03 Cancelar OC/OV][espec3]
+* [Especificação UC04 Atualizar Carteira][espec4]
+* [Especificação UC05 Transferir fundos][espec5]
+* [Especificação UC06 Gerar relatório individual][espec6]
+* [Especificação UC07 Gerar relatório posições][espec7]
 
 # Diagrama de Classes
 * [Diagrama de Classes][classes]
@@ -19,8 +26,15 @@
 [home]: https://github.com/EijiDogen/FEI_MDSMarket/wiki
 
 [casouso]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Casos-de-Uso
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
 
 [classes]: https://github.com/EijiDogen/BrainForHire/wiki
+
 
 [seque1]: https://github.com/EijiDogen/BrainForHire/wiki
 
