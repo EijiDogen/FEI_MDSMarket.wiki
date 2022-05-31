@@ -1,6 +1,3 @@
-# Caso de uso: Cadastrar
-Identificador: UC01
-
 ### Atores
 Principal: Cliente
 
