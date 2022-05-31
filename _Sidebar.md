@@ -27,7 +27,7 @@
 
 [casouso]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Casos-de-Uso
 [espec1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
-[espec2]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec2]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC02-Criar-OC-OV
 [espec3]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
 [espec4]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
 [espec5]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
