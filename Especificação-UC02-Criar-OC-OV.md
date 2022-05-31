@@ -14,26 +14,30 @@ Cliente deve estar na página de compra ou venda de ações
 ##
 ### Fluxo Principal 
 
-1. Cliente inicia o processo de compra/venda através da página de acesso.
-2. Sistema requisita informações do usuário.
-   - Nome completo
-   - Endereço
-   - CPF
-   - Telefone
-   - e-mail
-3. Cliente preenche os campos para sua identificação.
-4. Sistema confirma que esse cliente ainda não está cadastrado no sistema.
-5. Sistema requisita foto do documento de identidade.
-6. Usuário faz upload da foto.
-7. Sistema realiza upload de fotos para um servidor e pede por aprovação de um funcionário para prosseguir o cadastro.
-8. Funcionário valida e aprova as fotos.
-9. Sistema confirma o registro do usuário e informa ao usuário via e-mail que o cadastro foi bem sucedido.
-10. O cliente confirma que conclui o cadastro, encerrando o caso de uso.
+1. Cliente inicia o processo de compra/venda.
+2. Cliente abre página de busca de empresas.
+3. Sistema requisita nome da empresa ou código.
+4. Cliente informa nome da empresa ou código.
+5. Sistema retorna resultado de busca de empresa.
+6. Cliente seleciona a empresa da qual deseja comprar ou vender ações.
+7. Sistema retorna informações do valor da ação.
+8. Cliente seleciona o valor de negociação e cria pedido de compra/venda.
+9. Sistema confirma que a negociação é valida.
+10. Sistema envia o pedido de compra/venda para Broker.
+11. Sistema informa o cliente que o pedido foi criado com sucesso.
 
 ##
-### Fluxo de exceção
-4a. Sistema descobre que esse cliente já está registrado e não pode prosseguir com o cadastro.<br>
-4a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 1.
+### Fluxo alternativo
+2a. Cliente abre portfolio.<br>
+2a2. Sistema retorna todas as empresas da qual o cliente já comprou ações.<br>
+2a3. Cliente avança ao passo 6.<br>
 
-8a. Funcionário não aprova a foto devido a ilegibilidade ou os dados não conferem<br>
-8a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 1.
+### Fluxo de exceção
+5a. Sistema não encontra empresa especificada pelo cliente.<br>
+4a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 4.
+
+9a. Sistema não aprova a negociação devido a saldo insuficiente para compra<br>
+9a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 8.<br>
+
+9b. Sistema não aprova a negociação devido a número de ações insuficiente para venda<br>
+9b2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 8.<br>
