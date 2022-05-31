@@ -1,6 +1,5 @@
 ### Atores
-Principal: Cliente
-
+Principal: Cliente<br>
 Secundário: Funcionário
 
 ### Sumário
