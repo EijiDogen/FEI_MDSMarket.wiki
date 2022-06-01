@@ -1,5 +1,3 @@
-Identificador: UC03
-
 ### Atores
 Principal: Cliente<br>
 Secundário: Broker<br>
