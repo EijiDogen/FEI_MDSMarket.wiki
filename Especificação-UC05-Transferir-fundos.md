@@ -26,10 +26,10 @@ Cliente deve estar na página de compra ou venda de ações
 
 ##
 ### Fluxo alternativo
-4a. Cliente escolhe transferir dinheiro do banco para saldo.
-4a2. Sistema requisita valor a ser transferido.
-4a3. Cliente informa o valor a ser transferido.
-4a4. Sistema retorna um boleto para o cliente pagar.
-4a5. Cliente paga o boleto.
-4a6. Sistema confirma o pagamento e adiciona crédito ao saldo do cliente.
-4a7. Caso de uso encerrado.
+4a. Cliente escolhe transferir dinheiro do banco para saldo.<br>
+4a2. Sistema requisita valor a ser transferido.<br>
+4a3. Cliente informa o valor a ser transferido.<br>
+4a4. Sistema retorna um boleto para o cliente pagar.<br>
+4a5. Cliente paga o boleto.<br>
+4a6. Sistema confirma o pagamento e adiciona crédito ao saldo do cliente.<br>
+4a7. Caso de uso encerrado.<br>
