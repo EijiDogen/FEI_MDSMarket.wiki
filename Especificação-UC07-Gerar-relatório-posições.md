@@ -1,14 +1,14 @@
 ### Atores
-Principal: Cliente
+Principal: Auditores
 
 ### Sumário
 Processo onde o sistema gera um relatório de posições do pregão.
 
 ### Pós-Condições
-Sistema gera um relatório de posições e o cliente acessa.
+Sistema gera um relatório de posições para auditores.
  
 ### Pré-Condições
-Cliente deve estar autenticado na aplicação.
+O pregão mais recente deve ter sido terminado.
 
 ##
 ### Fluxo Principal 
