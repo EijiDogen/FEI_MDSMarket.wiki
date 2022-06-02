@@ -32,7 +32,7 @@
 [espec4]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC04-Atualizar-Carteira
 [espec5]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC05-Transferir-fundos
 [espec6]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC06-Gerar-relat%C3%B3rio-individual
-[espec7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastrar
+[espec7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Especifica%C3%A7%C3%A3o-UC07-Gerar-relat%C3%B3rio-posi%C3%A7%C3%B5es
 
 [classes]: https://github.com/EijiDogen/BrainForHire/wiki
 
