@@ -15,7 +15,14 @@
 * [Diagrama de Classes][classes]
 
 # Diagramas de Sequencia
-* [Diagramas de Sequencia][seque1]
+* [Diagramas de Sequencia 01][seque1]
+* [Diagramas de Sequencia 02][seque2]
+* [Diagramas de Sequencia 03][seque3]
+* [Diagramas de Sequencia 04][seque4]
+* [Diagramas de Sequencia 05][seque5]
+* [Diagramas de Sequencia 06][seque6]
+* [Diagramas de Sequencia 07][seque7]
+
 
 # Diagramas de Estado
 * [Diagramas de Estado][estado1]
@@ -37,7 +44,13 @@
 [classes]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-Classes
 
 
-[seque1]: https://github.com/EijiDogen/BrainForHire/wiki
+[seque1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-01
+[seque2]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-02
+[seque3]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-03
+[seque4]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-04
+[seque5]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-05
+[seque6]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-06
+[seque7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-07
 
 [estado1]: https://github.com/EijiDogen/BrainForHire/wiki
 
