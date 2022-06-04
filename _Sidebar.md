@@ -66,4 +66,4 @@
 [estado6]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-06
 [estado7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-07
 
-[ativ]: https://github.com/EijiDogen/BrainForHire/wiki
+[ativ]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Atividades
