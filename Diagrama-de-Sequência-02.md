@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EijiDogen/FEI_MDSMarket/main/MarketDiagramasDeSequencia/MarketSequencia02.drawio.png)
