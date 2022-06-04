@@ -25,7 +25,13 @@
 
 
 # Diagramas de Estado
-* [Diagramas de Estado][estado1]
+* [Diagramas de Estado 01][estado1]
+* [Diagramas de Estado 02][estado2]
+* [Diagramas de Estado 03][estado3]
+* [Diagramas de Estado 04][estado4]
+* [Diagramas de Estado 05][estado5]
+* [Diagramas de Estado 06][estado6]
+* [Diagramas de Estado 07][estado7]
 
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
@@ -53,5 +59,11 @@
 [seque7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-07
 
 [estado1]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado2]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado3]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado4]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado5]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado6]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado7]: https://github.com/EijiDogen/BrainForHire/wiki
 
 [ativ]: https://github.com/EijiDogen/BrainForHire/wiki
