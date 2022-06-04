@@ -58,12 +58,12 @@
 [seque6]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-06
 [seque7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Sequ%C3%AAncia-07
 
-[estado1]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado2]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado3]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado4]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado5]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado6]: https://github.com/EijiDogen/BrainForHire/wiki
-[estado7]: https://github.com/EijiDogen/BrainForHire/wiki
+[estado1]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-01
+[estado2]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-02
+[estado3]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-03
+[estado4]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-04
+[estado5]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-05
+[estado6]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-06
+[estado7]: https://github.com/EijiDogen/FEI_MDSMarket/wiki/Diagrama-de-Estados-07
 
 [ativ]: https://github.com/EijiDogen/BrainForHire/wiki
