@@ -25,13 +25,13 @@
 
 
 # Diagramas de Estado
-* [Diagramas de Estado 01][estado1]
-* [Diagramas de Estado 02][estado2]
-* [Diagramas de Estado 03][estado3]
-* [Diagramas de Estado 04][estado4]
-* [Diagramas de Estado 05][estado5]
-* [Diagramas de Estado 06][estado6]
-* [Diagramas de Estado 07][estado7]
+* [Diagramas de Estado Cliente][estado1]
+* [Diagramas de Estado Carteira][estado2]
+* [Diagramas de Estado Acao][estado3]
+* [Diagramas de Estado Ordem][estado4]
+* [Diagramas de Estado Empresa][estado5]
+* [Diagramas de Estado RelatorioIndividual][estado6]
+* [Diagramas de Estado RelatorioConsolidado][estado7]
 
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
